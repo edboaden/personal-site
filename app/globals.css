@@ -5,11 +5,13 @@
 :root {
   --background: #e9e0d9;
   --foreground: #3c2a1e;
+  --highlight: #cbc4cf;
 }
 
 .dark {
   --background: #1e1612;
   --foreground: #e9e0d9;
+  --highlight: #5b4e62;
 }
 
 @theme inline {
@@ -48,7 +50,7 @@ body {
   content: '';
   position: absolute;
   inset: 0;
-  background-color: #cbc4cf;
+  background-color: var(--highlight);
   transform-origin: left;
   transform: scaleX(0);
   animation: highlight-reveal 1s cubic-bezier(0.4, 0, 0.2, 1) var(--highlight-delay, 0.1s) forwards;
