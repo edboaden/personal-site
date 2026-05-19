@@ -6,7 +6,5 @@ links:
   github: "https://github.com/edboaden"
   instagram: "https://instagram.com/edboaden"
   linkedin: "https://linkedin.com/in/edboaden"
-nav:
-  - label: "Work"
-    href: "/work"
+nav: []
 ---
