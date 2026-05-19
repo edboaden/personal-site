@@ -34,3 +34,23 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+@keyframes highlight-reveal {
+  to { transform: scaleX(1); }
+}
+
+.text-highlight {
+  position: relative;
+  isolation: isolate;
+}
+
+.text-highlight::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-color: #cbc4cf;
+  transform-origin: left;
+  transform: scaleX(0);
+  animation: highlight-reveal 1s cubic-bezier(0.4, 0, 0.2, 1) var(--highlight-delay, 0.1s) forwards;
+  z-index: -1;
+}
