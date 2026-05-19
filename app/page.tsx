@@ -29,10 +29,10 @@ export default function Home() {
   ];
 
   return (
-    <main>
-      <Header name="Ed Boaden" location={fm.location} nav={fm.nav} />
+    <main className="grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-12 gap-x-4 px-6 sm:px-8">
+      <Header name="Ed Boaden" nav={fm.nav} />
       <Hero title={fm.title} bio={fm.bio} />
-      <SocialLinks links={socialLinks} />
+      <SocialLinks links={socialLinks} location={fm.location} />
     </main>
   );
 }

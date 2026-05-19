@@ -3,20 +3,22 @@ interface SocialLink {
   href: string;
 }
 
-export default function SocialLinks({ links }: { links: SocialLink[] }) {
+interface SocialLinksProps {
+  links: SocialLink[];
+  location: string;
+}
+
+export default function SocialLinks({ links, location }: SocialLinksProps) {
   return (
-    <div className="grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-12 gap-x-4 px-6 sm:px-8 py-10 sm:py-12">
-      <div className="col-span-4 sm:col-span-8 lg:col-span-12 flex gap-6 sm:gap-8">
+    <footer className="col-span-4 sm:col-span-8 lg:col-span-12 flex justify-between items-center py-10 sm:py-12">
+      <div className="flex gap-6 sm:gap-8">
         {links.map(({ label, href }) => (
-          <a
-            key={label}
-            href={href}
-            className="text-sm underline underline-offset-4"
-          >
+          <a key={label} href={href} className="underline underline-offset-4">
             {label}
           </a>
         ))}
       </div>
-    </div>
+      <span>{location}</span>
+    </footer>
   );
 }

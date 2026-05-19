@@ -23,7 +23,7 @@ export default function ThemeToggle() {
     <button
       onClick={toggle}
       aria-label="Toggle dark mode"
-      className="text-sm underline underline-offset-4 cursor-pointer bg-transparent border-0 p-0 font-[inherit] text-inherit"
+      className="underline underline-offset-4 cursor-pointer bg-transparent border-0 p-0 font-[inherit] text-inherit"
     >
       {dark ? "Light" : "Dark"}
     </button>
