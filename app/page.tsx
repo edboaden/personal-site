@@ -29,7 +29,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-12 gap-x-4 px-6 sm:px-8">
+    <main className="grid grid-cols-4 sm:grid-cols-8 lg:grid-cols-12 gap-x-4 px-6 sm:px-8 max-w-7xl mx-auto w-full">
       <Header name="Ed Boaden" nav={fm.nav} />
       <Hero title={fm.title} bio={fm.bio} />
       <SocialLinks links={socialLinks} location={fm.location} />
